@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "14062436989",
+    "project_id": "stormresq-2929a",
+    "storage_bucket": "stormresq-2929a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:14062436989:android:6862e7d25a3b16ef786714",
+        "android_client_info": {
+          "package_name": "com.live.stormresq"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXMdOPXVUyuZ74y_wf_cMlqEc0B0yKMtY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
